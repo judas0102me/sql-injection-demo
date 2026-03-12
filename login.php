@@ -14,6 +14,7 @@ $sql = "SELECT * FROM usuarios
         WHERE usuario = '$usuario' 
         AND password = '$password'";
 
+
 $result = $conn->query($sql);
 
 $acceso = ($result->num_rows > 0);
